@@ -212,15 +212,30 @@ flowchart LR
 <td align="center" width="33%">
 <br/>
 
-### 📈 &nbsp;AI Berkshire <code>US Edition</code>
-<p><i>4대 가치투자 대가 AI 에이전트 리서치 팀</i></p>
+### 💄 &nbsp;서포랩스 <code>SUPPO-LABS</code>
+<p><i>뷰티 브랜드 서포터즈 운영 대행</i></p>
 
-<a href="https://github.com/uwol-is-june/seohak-gaemi-club">
-  <img src="./assets/badges/repo-purple.svg"/>
+<a href="https://suppo-labs.vercel.app">
+  <img src="./assets/badges/website-pink.svg"/>
 </a>
 
 <br/><br/>
 </td>
+<td align="center" width="33%">
+<br/>
+
+### 🧪 &nbsp;멍멍멍멍멍 실험실 <code>Mungx5 Lab</code>
+<p><i>데이터 → 가설 → 실험 → 결과 기획 실험 기록</i></p>
+
+<a href="https://mungx5-exp.vercel.app">
+  <img src="./assets/badges/website-pink.svg"/>
+</a>
+<br/><sub>🔒 팀 공유용 · 비밀번호 필요</sub>
+
+<br/><br/>
+</td>
+</tr>
+<tr>
 <td align="center" width="33%">
 <br/>
 
@@ -247,6 +262,7 @@ flowchart LR
 | :-- | :-- | :-- |
 | 📈 [**AI Berkshire US**](https://github.com/uwol-is-june/seohak-gaemi-club) | 버핏 · 멍거 등 4대가 관점의 AI 에이전트가 서로 반박하며 미국 주식을 분석하는 Claude Code 스킬 12종 + 대시보드 | Claude Code · Python |
 | 🖼️ [**cardnews-agent**](https://github.com/uwol-is-june/cardnews-agent) | `cards.json` 하나로 인스타 카드뉴스 1080×1350 PNG와 캡션 생성. "AI 티" 나는 문장을 코드로 검사 | Node.js · Headless Edge |
+| 🗂️ **escape** <sub>🔒 Private</sub> | 마스터 이력서 · 포트폴리오를 공고별로 재구성하고 채용 공고를 수집해 대시보드로 보는 취업 준비 워크스페이스 | Claude Code · Python |
 | 📊 [**incar_stock**](https://github.com/uwol-is-june/incar_stock) | 평일 장 마감 후 주가 · 재무 데이터를 자동 수집하고 Gemini가 요약하는 대시보드 ([Live](https://incar-stock.vercel.app)) | Python · GitHub Actions · Gemini |
 | 🏆 [**devtier**](https://github.com/uwol-is-june/devtier) | 잔디 데이터로 전투력 점수 · 티어를 매기고 README 뱃지로 내보내기 | Next.js · GitHub API |
 
@@ -293,9 +309,6 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://portfolio-seojun.vercel.app">
-  <img src="./assets/badges/website-pink.svg"/>
-</a>
 <a href="https://github.com/uwol-is-june?tab=repositories">
   <img src="./assets/badges/repo-purple.svg"/>
 </a>
