@@ -1,24 +1,3 @@
-<!-- 타이핑 애니메이션 -->
-<div align="center">
-
-<br/>
-
-<a href="https://github.com/uwol-is-june">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FFC6&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Uwol+%F0%9F%91%8B;Product+Owner+who+ships;Discovery+%E2%86%92+Hypothesis+%E2%86%92+Experiment+%E2%86%92+Learn;10%2B+products+built+%26+launched+with+AI" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<p>
-  <img src="./assets/badges/role-product-owner-00ffc6.svg"/>
-  <img src="./assets/badges/focus-discovery-delivery-8338ec.svg"/><br/>
-  <img src="https://komarev.com/ghpvc/?username=uwol-is-june&style=for-the-badge&color=8338EC&label=PROFILE+VIEWS&labelColor=0F0F23"/>
-</p>
-
-</div>
-
-<br/>
-
 <!-- ABOUT -->
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> &nbsp;`About Me`
 
@@ -53,17 +32,6 @@ flowchart LR
     D --> E["📝 Learn<br/>배운 점 기록"]
     E -.다음 회차.-> A
 ```
-
-<div align="center">
-
-| 원칙 | 실제로 하는 것 |
-| :-- | :-- |
-| **문제부터** | Amplitude · GA4 데이터에서 이탈 지점을 먼저 찾고<br/>그걸 기준으로 백로그를 세운다 |
-| **작게, 빠르게** | 기획서 대신 동작하는 프로토타입을 먼저 올리고<br/>사용자 반응을 바로 확인한다 |
-| **기록이 자산** | 실험마다 가설 → 설계 → 결과 → 배운 점을 남기고<br/>다음 회차의 출발점으로 쓴다 |
-| **AI는 팀원** | 리서치 · 프로토타이핑 · 반복 작업은<br/>Claude Code로 자동화한다 |
-
-</div>
 
 <br/>
 
@@ -308,7 +276,6 @@ flowchart LR
 </a>
 
 <p><b>📮 std06158@naver.com</b></p>
-<p><i>제품 이야기, 실험 아이디어, 협업 제안<br/>모두 환영합니다</i></p>
 
 </div>
 
