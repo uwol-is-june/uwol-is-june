@@ -263,21 +263,5 @@ flowchart LR
 
 <br/>
 
-<!-- CONNECT -->
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> &nbsp;`Connect`
-
-<div align="center">
-
-<a href="mailto:std06158@naver.com">
-  <img src="./assets/badges/email-mint.svg"/>
-</a>
-<a href="https://github.com/uwol-is-june?tab=repositories">
-  <img src="./assets/badges/repo-purple.svg"/>
-</a>
-
-<p><b>📮 std06158@naver.com</b></p>
-
-</div>
-
 <!-- FOOTER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8338EC,100:00FFC6&height=120&section=footer" width="100%"/>
