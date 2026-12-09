@@ -262,6 +262,3 @@ flowchart LR
 </div>
 
 <br/>
-
-<!-- FOOTER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8338EC,100:00FFC6&height=120&section=footer" width="100%"/>
