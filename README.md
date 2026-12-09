@@ -3,6 +3,12 @@
 
 <br/>
 
+<a href="https://github.com/uwol-is-june">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FFC6&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Uwol+%F0%9F%91%8B;Product+Owner+who+ships;Discovery+%E2%86%92+Hypothesis+%E2%86%92+Experiment+%E2%86%92+Learn;10%2B+products+built+%26+launched+with+AI" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
 <p>
   <img src="./assets/badges/role-product-owner-00ffc6.svg"/>
   <img src="./assets/badges/focus-discovery-delivery-8338ec.svg"/><br/>
@@ -33,6 +39,31 @@ currently:
   - 🧪 데이터 기반 의사결정 연습 중
   - 🤝 개발팀과 같은 언어로 대화하기 위해 코드도 가까이
 ```
+
+<br/>
+
+<!-- HOW I WORK -->
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="28"> &nbsp;`How I Work`
+
+```mermaid
+flowchart LR
+    A["🔍 Data<br/>문제 발견"] --> B["💡 Hypothesis<br/>가설 수립"]
+    B --> C["🧪 Experiment<br/>작게 검증"]
+    C --> D["📊 Result<br/>지표로 판단"]
+    D --> E["📝 Learn<br/>배운 점 기록"]
+    E -.다음 회차.-> A
+```
+
+<div align="center">
+
+| 원칙 | 실제로 하는 것 |
+| :-- | :-- |
+| **문제부터** | Amplitude · GA4 데이터에서 이탈 지점을 먼저 찾고 백로그를 세운다 |
+| **작게, 빠르게** | 기획서 대신 동작하는 프로토타입을 Vercel에 올려 바로 반응을 본다 |
+| **기록이 자산** | 실험마다 가설 → 설계 → 결과 → 배운 점을 남겨 다음 회차에 쓴다 |
+| **AI는 팀원** | Claude Code로 리서치 · 프로토타이핑 · 반복 작업을 자동화한다 |
+
+</div>
 
 <br/>
 
@@ -166,6 +197,33 @@ currently:
 <td align="center" width="33%">
 <br/>
 
+### ⚡ &nbsp;버스터콜 <code>Buster Call</code>
+<p><i>로그인 없이 모두가 되는 시간 찾기</i></p>
+
+<a href="https://buster-call.vercel.app">
+  <img src="./assets/badges/website-pink.svg"/>
+</a>
+<a href="https://github.com/uwol-is-june/buster-call">
+  <img src="./assets/badges/repo-purple.svg"/>
+</a>
+
+<br/><br/>
+</td>
+<td align="center" width="33%">
+<br/>
+
+### 📈 &nbsp;AI Berkshire <code>US Edition</code>
+<p><i>4대 가치투자 대가 AI 에이전트 리서치 팀</i></p>
+
+<a href="https://github.com/uwol-is-june/seohak-gaemi-club">
+  <img src="./assets/badges/repo-purple.svg"/>
+</a>
+
+<br/><br/>
+</td>
+<td align="center" width="33%">
+<br/>
+
 ### 🚧 &nbsp;Coming Soon
 <p><i>다음 프로젝트를 준비 중입니다</i></p>
 
@@ -179,6 +237,28 @@ currently:
 
 <br/>
 
+
+<!-- TOOLS & EXPERIMENTS -->
+## <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="28"> &nbsp;`Tools & Experiments`
+
+> 반복되는 일을 줄이려고 직접 만든 도구들
+
+| 프로젝트 | 한 줄 소개 | 스택 |
+| :-- | :-- | :-- |
+| 📈 [**AI Berkshire US**](https://github.com/uwol-is-june/seohak-gaemi-club) | 버핏 · 멍거 등 4대가 관점의 AI 에이전트가 서로 반박하며 미국 주식을 분석하는 Claude Code 스킬 12종 + 대시보드 | Claude Code · Python |
+| 🖼️ [**cardnews-agent**](https://github.com/uwol-is-june/cardnews-agent) | `cards.json` 하나로 인스타 카드뉴스 1080×1350 PNG와 캡션 생성. "AI 티" 나는 문장을 코드로 검사 | Node.js · Headless Edge |
+| 📊 [**incar_stock**](https://github.com/uwol-is-june/incar_stock) | 평일 장 마감 후 주가 · 재무 데이터를 자동 수집하고 Gemini가 요약하는 대시보드 ([Live](https://incar-stock.vercel.app)) | Python · GitHub Actions · Gemini |
+| 🏆 [**devtier**](https://github.com/uwol-is-june/devtier) | 잔디 데이터로 전투력 점수 · 티어를 매기고 README 뱃지로 내보내기 | Next.js · GitHub API |
+
+<br/>
+
+<!-- RECENT ACTIVITY -->
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> &nbsp;`Recent Activity`
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<br/>
 
 <!-- GITHUB STATS -->
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> &nbsp;`GitHub Stats`
@@ -207,3 +287,22 @@ currently:
 </div>
 
 <br/>
+
+<!-- CONNECT -->
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> &nbsp;`Connect`
+
+<div align="center">
+
+<a href="https://portfolio-seojun.vercel.app">
+  <img src="./assets/badges/website-pink.svg"/>
+</a>
+<a href="https://github.com/uwol-is-june?tab=repositories">
+  <img src="./assets/badges/repo-purple.svg"/>
+</a>
+
+<p><i>제품 이야기, 실험 아이디어, 협업 제안 모두 환영합니다</i></p>
+
+</div>
+
+<!-- FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8338EC,100:00FFC6&height=120&section=footer" width="100%"/>
