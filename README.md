@@ -58,10 +58,10 @@ flowchart LR
 
 | 원칙 | 실제로 하는 것 |
 | :-- | :-- |
-| **문제부터** | Amplitude · GA4 데이터에서 이탈 지점을 먼저 찾고 백로그를 세운다 |
-| **작게, 빠르게** | 기획서 대신 동작하는 프로토타입을 Vercel에 올려 바로 반응을 본다 |
-| **기록이 자산** | 실험마다 가설 → 설계 → 결과 → 배운 점을 남겨 다음 회차에 쓴다 |
-| **AI는 팀원** | Claude Code로 리서치 · 프로토타이핑 · 반복 작업을 자동화한다 |
+| **문제부터** | Amplitude · GA4 데이터에서 이탈 지점을 먼저 찾고<br/>그걸 기준으로 백로그를 세운다 |
+| **작게, 빠르게** | 기획서 대신 동작하는 프로토타입을 먼저 올리고<br/>사용자 반응을 바로 확인한다 |
+| **기록이 자산** | 실험마다 가설 → 설계 → 결과 → 배운 점을 남기고<br/>다음 회차의 출발점으로 쓴다 |
+| **AI는 팀원** | 리서치 · 프로토타이핑 · 반복 작업은<br/>Claude Code로 자동화한다 |
 
 </div>
 
@@ -198,7 +198,7 @@ flowchart LR
 <br/>
 
 ### ⚡ &nbsp;버스터콜 <code>Buster Call</code>
-<p><i>로그인 없이 모두가 되는 시간 찾기</i></p>
+<p><i>로그인 없이<br/>모두가 되는 시간 찾기</i></p>
 
 <a href="https://buster-call.vercel.app">
   <img src="./assets/badges/website-pink.svg"/>
@@ -213,7 +213,7 @@ flowchart LR
 <br/>
 
 ### 💄 &nbsp;서포랩스 <code>SUPPO-LABS</code>
-<p><i>뷰티 브랜드 서포터즈 운영 대행</i></p>
+<p><i>뷰티 브랜드<br/>서포터즈 운영 대행</i></p>
 
 <a href="https://suppo-labs.vercel.app">
   <img src="./assets/badges/website-pink.svg"/>
@@ -224,8 +224,8 @@ flowchart LR
 <td align="center" width="33%">
 <br/>
 
-### 🧪 &nbsp;멍멍멍멍멍 실험실 <code>Mungx5 Lab</code>
-<p><i>데이터 → 가설 → 실험 → 결과 기획 실험 기록</i></p>
+### 🧪 &nbsp;실험실 <code>Mungx5 Lab</code>
+<p><i>멍멍멍멍멍 기획 실험 기록<br/>데이터 → 가설 → 실험 → 결과</i></p>
 
 <a href="https://mungx5-exp.vercel.app">
   <img src="./assets/badges/website-pink.svg"/>
@@ -252,31 +252,18 @@ flowchart LR
 
 <br/>
 
-
 <!-- TOOLS & EXPERIMENTS -->
 ## <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="28"> &nbsp;`Tools & Experiments`
 
 > 반복되는 일을 줄이려고 직접 만든 도구들
 
-| 프로젝트 | 한 줄 소개 | 스택 |
+| 프로젝트 | 소개 | 스택 |
 | :-- | :-- | :-- |
-| 📈 [**AI Berkshire US**](https://github.com/uwol-is-june/seohak-gaemi-club) | 버핏 · 멍거 등 4대가 관점의 AI 에이전트가 서로 반박하며 미국 주식을 분석하는 Claude Code 스킬 12종 + 대시보드 | Claude Code · Python |
-| 🖼️ [**cardnews-agent**](https://github.com/uwol-is-june/cardnews-agent) | `cards.json` 하나로 인스타 카드뉴스 1080×1350 PNG와 캡션 생성. "AI 티" 나는 문장을 코드로 검사 | Node.js · Headless Edge |
-| 🗂️ **escape** <sub>🔒 Private</sub> | 마스터 이력서 · 포트폴리오를 공고별로 재구성하고 채용 공고를 수집해 대시보드로 보는 취업 준비 워크스페이스 | Claude Code · Python |
-| 📊 [**incar_stock**](https://github.com/uwol-is-june/incar_stock) | 평일 장 마감 후 주가 · 재무 데이터를 자동 수집하고 Gemini가 요약하는 대시보드 ([Live](https://incar-stock.vercel.app)) | Python · GitHub Actions · Gemini |
-| 🏆 [**devtier**](https://github.com/uwol-is-june/devtier) | 잔디 데이터로 전투력 점수 · 티어를 매기고 README 뱃지로 내보내기 | Next.js · GitHub API |
-
-<br/>
-
-<!-- RECENT ACTIVITY -->
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> &nbsp;`Recent Activity`
-
-<!--START_SECTION:activity-->
-1. 🎉 Merged PR [#471](https://github.com/Podo-Store/FE/pull/471) in [Podo-Store/FE](https://github.com/Podo-Store/FE)
-2. ℹ️ Labeled PR [#471](https://github.com/Podo-Store/FE/pull/471) in [Podo-Store/FE](https://github.com/Podo-Store/FE)
-3. 💪 Opened PR [#471](https://github.com/Podo-Store/FE/pull/471) in [Podo-Store/FE](https://github.com/Podo-Store/FE)
-4. ❗ Opened issue [#470](https://github.com/Podo-Store/FE/issues/470) in [Podo-Store/FE](https://github.com/Podo-Store/FE)
-<!--END_SECTION:activity-->
+| 📈 [**AI Berkshire US**](https://github.com/uwol-is-june/seohak-gaemi-club) | 버핏 · 멍거 등 4대가 관점의 AI 에이전트가<br/>서로 반박하며 미국 주식을 분석하는 리서치 팀 | Claude Code<br/>Python |
+| 🖼️ [**cardnews-agent**](https://github.com/uwol-is-june/cardnews-agent) | `cards.json` 하나로 인스타 카드뉴스와 캡션을 생성<br/>"AI 티" 나는 문장은 코드로 걸러냄 | Node.js<br/>Headless Edge |
+| 🗂️ **escape** <sub>🔒 Private</sub> | 이력서 · 포트폴리오를 공고별로 재구성하고<br/>채용 공고를 모아 대시보드로 보는 워크스페이스 | Claude Code<br/>Python |
+| 📊 [**incar_stock**](https://github.com/uwol-is-june/incar_stock) | 장 마감 후 주가 · 재무 데이터를 자동 수집하고<br/>Gemini가 요약하는 대시보드 ([Live](https://incar-stock.vercel.app)) | Python · Gemini<br/>GitHub Actions |
+| 🏆 [**devtier**](https://github.com/uwol-is-june/devtier) | 잔디 데이터로 전투력 점수와 티어를 매기고<br/>README 뱃지로 내보내는 서비스 | Next.js<br/>GitHub API |
 
 <br/>
 
@@ -313,11 +300,15 @@ flowchart LR
 
 <div align="center">
 
+<a href="mailto:std06158@naver.com">
+  <img src="./assets/badges/email-mint.svg"/>
+</a>
 <a href="https://github.com/uwol-is-june?tab=repositories">
   <img src="./assets/badges/repo-purple.svg"/>
 </a>
 
-<p><i>제품 이야기, 실험 아이디어, 협업 제안 모두 환영합니다</i></p>
+<p><b>📮 std06158@naver.com</b></p>
+<p><i>제품 이야기, 실험 아이디어, 협업 제안<br/>모두 환영합니다</i></p>
 
 </div>
 
