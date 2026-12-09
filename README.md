@@ -272,6 +272,10 @@ flowchart LR
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> &nbsp;`Recent Activity`
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#471](https://github.com/Podo-Store/FE/pull/471) in [Podo-Store/FE](https://github.com/Podo-Store/FE)
+2. ℹ️ Labeled PR [#471](https://github.com/Podo-Store/FE/pull/471) in [Podo-Store/FE](https://github.com/Podo-Store/FE)
+3. 💪 Opened PR [#471](https://github.com/Podo-Store/FE/pull/471) in [Podo-Store/FE](https://github.com/Podo-Store/FE)
+4. ❗ Opened issue [#470](https://github.com/Podo-Store/FE/issues/470) in [Podo-Store/FE](https://github.com/Podo-Store/FE)
 <!--END_SECTION:activity-->
 
 <br/>
